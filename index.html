@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>FINAL SHIFT | Wiki</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #080808;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at center, rgba(120, 0, 0, 0.16), transparent 65%),
+        linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.8));
+      pointer-events: none;
+    }
+
+    .topbar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 7%;
+      border-bottom: 1px solid #242424;
+    }
+
+    .logo {
+      color: #d71920;
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+
+    .wiki-label {
+      color: #888;
+      font-size: 11px;
+      letter-spacing: 4px;
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .status {
+      color: #e02b32;
+      border: 1px solid #632024;
+      padding: 9px 17px;
+      font-size: 10px;
+      letter-spacing: 4px;
+      margin-bottom: 35px;
+      animation: pulse 2s infinite;
+    }
+
+    h1 {
+      font-size: clamp(48px, 10vw, 105px);
+      font-weight: 900;
+      letter-spacing: 8px;
+      line-height: 1;
+      color: #fff;
+      text-shadow: 0 0 35px rgba(180, 0, 0, .2);
+    }
+
+    h1 span {
+      color: #c71920;
+    }
+
+    .subtitle {
+      margin-top: 20px;
+      color: #888;
+      letter-spacing: 5px;
+      font-size: 12px;
+    }
+
+    .divider {
+      width: 65px;
+      height: 2px;
+      background: #c71920;
+      margin: 38px 0;
+    }
+
+    h2 {
+      font-size: clamp(19px, 4vw, 27px);
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      color: #888;
+      font-size: 14px;
+      line-height: 1.8;
+      max-width: 480px;
+    }
+
+    .date {
+      margin-top: 35px;
+      padding: 18px 35px;
+      border: 1px solid #482024;
+      background: rgba(100, 0, 0, .08);
+    }
+
+    .date small {
+      display: block;
+      color: #999;
+      letter-spacing: 3px;
+      font-size: 10px;
+      margin-bottom: 10px;
+    }
+
+    .date strong {
+      color: #e02b32;
+      font-size: 23px;
+      letter-spacing: 3px;
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid #242424;
+      padding: 22px;
+      text-align: center;
+      color: #555;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .55; }
+    }
+
+    @media (max-width: 500px) {
+      .topbar { padding: 20px; }
+      .logo { font-size: 17px; }
+      .wiki-label { font-size: 9px; }
+      h1 { letter-spacing: 4px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="logo">FINAL SHIFT</div>
+    <div class="wiki-label">OFFICIAL WIKI</div>
+  </header>
+
+  <main>
+    <div class="status">● WEBSITE STATUS: NOT RELEASED</div>
+
+    <h1>FINAL <span>SHIFT</span></h1>
+    <p class="subtitle">OFFICIAL GAME WIKI</p>
+
+    <div class="divider"></div>
+
+    <h2>The website is not out yet.</h2>
+
+    <p class="description">
+      The official FINAL SHIFT website is currently being prepared.
+      Information, characters, lore and development details
+      will be available when it launches.
+    </p>
+
+    <div class="date">
+      <small>CHECK BACK ON</small>
+      <strong>JANUARY 3, 2027</strong>
+    </div>
+  </main>
+
+  <footer>
+    FINAL SHIFT © 2026 · ALL RIGHTS RESERVED
+  </footer>
+</body>
+</html>
